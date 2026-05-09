@@ -52,8 +52,8 @@ class _YOLODetectionState extends State<YOLODetection> {
         modelPath: 'assets/models/best_float32.tflite',
         task: YOLOTask.detect,
         useGpu: false,
-        confidenceThreshold: 0.5,
-        iouThreshold: 0.25,
+        confidenceThreshold: 0.55,
+        iouThreshold: 0.45,
         lensFacing: LensFacing.back,
         showOverlays: true,
         onResult: (results) {
